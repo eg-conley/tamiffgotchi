@@ -1,0 +1,18 @@
+/* Default colors */
+:root {
+  --primary-color: #00335c;
+  --accent-color: #005599;
+  --text-color: #fef9c3;
+  --hover-pressed-color: #003966;
+  --disabled-color: #6b7885;
+}
+
+body {
+  font-family: 'Space Mono', sans-serif;
+  text-align: center;
+  color: var(--text-color);
+  min-height: 100vh;
+  background-color: var(--primary-color);
+  margin: 0;
+  padding: 0;
+}

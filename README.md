@@ -96,7 +96,26 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 
 ## Project Structure
 
-Overview of the folder and file structure.
+```text
+src/
+  main.ts                 Browser bootstrap
+  main.server.ts          Server-side Angular bootstrap
+  server.ts               Express host for Angular SSR
+  app/
+    app.routes.ts          Home and pet screen routes
+    app.routes.server.ts   Per-route server rendering modes
+    app.config.ts          Shared Angular providers
+    app.config.server.ts   Server rendering providers
+    screens/
+      home-screen/         Start or continue the single save
+      pet-screen/          Pet status and interactions
+      ui-preview-screen/   Ui previews for developers
+    services/
+      data.service.ts      Single browser-stored game save
+```
+
+The pet route is client-rendered because its save is stored in browser
+`localStorage`; the home route can be prerendered.
 
 ## Technologies Used
 

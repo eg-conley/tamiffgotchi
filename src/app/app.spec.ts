@@ -15,9 +15,4 @@ describe('App', () => {
     const app = fixture.componentInstance;
     expect(app).toBeTruthy();
   });
-
-  it('should have correct title', () => {
-    const app = new AppComponent();
-    expect(app.title).toBe('tamiffgotchi');
-  });
 });

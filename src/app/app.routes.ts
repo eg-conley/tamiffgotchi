@@ -1,11 +1,11 @@
 import { Routes } from '@angular/router';
-// import { AppComponent } from './app.component'
-import { MenuComponent } from './components/menu/menu.component';
-import { PenComponent } from './components/pen/pen.component';
+import { HomeScreenComponent } from './screens/home-screen/home-screen.component';
+import { PetScreenComponent } from './screens/pet-screen/pet-screen.component';
+import { UiPreviewScreenComponent } from './screens/ui-preview-screen/ui-preview-screen.component';
 
 export const routes: Routes = [
-  { path: '', component: MenuComponent },
-  { path: 'pen-one', component: PenComponent, data: { pen: 'penOne' } },
-  { path: 'pen-two', component: PenComponent, data: { pen: 'penTwo' } },
-  { path: 'pen-three', component: PenComponent, data: { pen: 'penThree' } },
+  { path: '', component: HomeScreenComponent },
+  { path: 'pet', component: PetScreenComponent },
+  { path: 'ui-preview', component: UiPreviewScreenComponent },
+  { path: '**', redirectTo: '' },
 ];

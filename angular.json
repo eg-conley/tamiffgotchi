@@ -21,9 +21,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/assets/styles/global.css"
-            ],
+            "styles": ["src/styles/global.scss"],
             "server": "src/main.server.ts",
             "outputMode": "server",
             "ssr": {
@@ -79,9 +77,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/assets/styles/global.css"
-            ]
+            "styles": ["src/styles/global.scss"]
           }
         },
         "e2e": {
