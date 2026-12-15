@@ -1,5 +1,5 @@
 import { isPlatformBrowser } from '@angular/common';
-import { Inject, Injectable, PLATFORM_ID } from '@angular/core';
+import { inject, PLATFORM_ID, Service } from '@angular/core';
 
 export interface GameData {
   petName: string;
@@ -9,13 +9,10 @@ export interface GameData {
   cleanliness: number;
 }
 
-@Injectable({
-  providedIn: 'root',
-})
+@Service()
 export class DataService {
   private readonly key = 'this-will-be-more-secure';
-
-  constructor(@Inject(PLATFORM_ID) private platformId: object) {}
+  private readonly platformId = inject(PLATFORM_ID);
 
   saveGameData(gameData: GameData): void {
     if (isPlatformBrowser(this.platformId)) {

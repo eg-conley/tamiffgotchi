@@ -1,8 +1,11 @@
 import { expect, test } from '@playwright/test';
 
-test('has title', async ({ page }) => {
+test('renders the home screen', async ({ page }) => {
   await page.goto('/');
+  await expect(page.getByText('home screen', { exact: true })).toBeVisible();
+});
 
-  // Expect a title "to contain" a substring.
-  await expect(page).toHaveTitle(/tamiffgotchi/);
+test('renders the pet screen', async ({ page }) => {
+  await page.goto('/pet');
+  await expect(page.getByText('pet screen', { exact: true })).toBeVisible();
 });
